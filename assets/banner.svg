@@ -1,107 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Adi Muhamad Muhsidi, S.SI., M.Kom. — Dosen S1 Bisnis Digital UNIKU &amp; Founder PT Digital Pustaka Karya Indonesia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Adi Muhamad Muhsidi, S.SI., M.Kom. — Dosen S1 Bisnis Digital UNIKU, Founder PT Digital Pustaka Karya Indonesia, Co-Founder &amp; CTO Peta Trader">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1120"/>
-      <stop offset="55%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e1b4b"/>
+      <stop offset="0%" stop-color="#1e1e1e"/>
+      <stop offset="55%" stop-color="#242424"/>
+      <stop offset="100%" stop-color="#2c001e"/>
     </linearGradient>
 
-    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    <radialGradient id="glowOrange" cx="10%" cy="10%" r="44%">
+      <stop offset="0%" stop-color="#e95420" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e95420" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="glowIndigo" cx="84%" cy="78%" r="52%">
-      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    <radialGradient id="glowAubergine" cx="90%" cy="25%" r="48%">
+      <stop offset="0%" stop-color="#77216f" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#77216f" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowDeepAubergine" cx="55%" cy="92%" r="50%">
+      <stop offset="0%" stop-color="#2c001e" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#2c001e" stop-opacity="0"/>
     </radialGradient>
 
     <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.85"/>
-      <stop offset="75%" stop-color="#818cf8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#e95420" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#e95420" stop-opacity="0.9"/>
+      <stop offset="72%" stop-color="#77216f" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#77216f" stop-opacity="0"/>
     </linearGradient>
 
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="72%" stop-color="#e0f2fe"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
+      <stop offset="0%" stop-color="#f7f7f7"/>
+      <stop offset="68%" stop-color="#f7f7f7"/>
+      <stop offset="100%" stop-color="#f4c7b5"/>
     </linearGradient>
 
     <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.1"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#b0b0b0" stroke-width="0.6" stroke-opacity="0.06"/>
     </pattern>
 
     <clipPath id="cardClip">
-      <rect x="0" y="0" width="1200" height="320" rx="16" ry="16"/>
+      <rect x="0" y="0" width="1200" height="340" rx="12" ry="12"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Background -->
-    <rect width="1200" height="320" fill="url(#bgGrad)"/>
-    <rect width="1200" height="320" fill="url(#gridPattern)"/>
-    <rect width="1200" height="320" fill="url(#glowCyan)"/>
-    <rect width="1200" height="320" fill="url(#glowIndigo)"/>
+    <!-- Background (Ubuntu Yaru Warm Neutral & Aubergine) -->
+    <rect width="1200" height="340" fill="url(#bgGrad)"/>
+    <rect width="1200" height="340" fill="url(#gridPattern)"/>
+    <rect width="1200" height="340" fill="url(#glowOrange)"/>
+    <rect width="1200" height="340" fill="url(#glowAubergine)"/>
+    <rect width="1200" height="340" fill="url(#glowDeepAubergine)"/>
 
-    <!-- Decorative Right Geometric Code Accent -->
-    <g opacity="0.22" stroke="#38bdf8" stroke-width="1.2" fill="none">
-      <circle cx="1055" cy="155" r="95" stroke-dasharray="6 6"/>
-      <circle cx="1055" cy="155" r="64" stroke="#818cf8"/>
-      <circle cx="1055" cy="155" r="32" stroke="#38bdf8" stroke-dasharray="3 4"/>
+    <!-- Decorative Right Yaru Geometric Accent -->
+    <g fill="none">
+      <circle cx="1045" cy="154" r="94" stroke="#e95420" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="6 6"/>
+      <circle cx="1045" cy="154" r="64" stroke="#77216f" stroke-opacity="0.65" stroke-width="1.5"/>
+      <circle cx="1045" cy="154" r="34" stroke="#e49ce0" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="3 4"/>
     </g>
-    <g opacity="0.55" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="13" fill="#38bdf8">
-      <text x="990" y="150">&lt;AI / RAG&gt;</text>
-      <text x="1005" y="170" fill="#a5b4fc" font-size="11">@adimhsd</text>
+    <!-- 3-dot Ubuntu/Yaru accent nodes on outer ring -->
+    <g>
+      <circle cx="1045" cy="60" r="4.5" fill="#e95420"/>
+      <circle cx="1126" cy="201" r="4.5" fill="#e49ce0"/>
+      <circle cx="964" cy="201" r="4.5" fill="#26a269"/>
+    </g>
+    <g text-anchor="middle" font-family="'Ubuntu Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace">
+      <text x="1045" y="150" font-size="13" font-weight="700" fill="#e95420">&lt;AI / GCP / CTO&gt;</text>
+      <text x="1045" y="170" font-size="11.5" fill="#e49ce0">@adimhsd</text>
     </g>
 
     <!-- Top & Bottom Accent Lines -->
     <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)"/>
-    <rect x="0" y="317" width="1200" height="3" fill="url(#accentLine)"/>
+    <rect x="0" y="337" width="1200" height="3" fill="url(#accentLine)"/>
 
-    <!-- Top Badge Pill -->
-    <g transform="translate(56, 38)">
-      <rect x="0" y="0" width="505" height="30" rx="15" fill="#0ea5e9" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
-      <text x="18" y="20" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8" fill="#38bdf8">
-        ⚡ CATATAN DOSEN SONTOLOYO • LECTURER BY DAY, CODER BY NIGHT
+    <!-- Top Eyebrow Pill -->
+    <g transform="translate(56, 30)">
+      <rect x="0" y="0" width="336" height="30" rx="15" fill="#e95420" fill-opacity="0.14" stroke="#e95420" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="18" cy="15" r="4" fill="#e95420"/>
+      <text x="32" y="19.5" font-family="'Ubuntu Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#f7f7f7">
+        LECTURER BY DAY • CODER BY NIGHT
       </text>
     </g>
 
     <!-- Main Title -->
-    <text x="56" y="128" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.6" fill="url(#titleGrad)">
+    <text x="56" y="112" font-family="'Ubuntu', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5" fill="url(#titleGrad)">
       Adi Muhamad Muhsidi, S.SI., M.Kom.
     </text>
 
     <!-- Subtitle Roles -->
-    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="17" fill="#cbd5e1">
-      <circle cx="62" cy="166" r="4" fill="#38bdf8"/>
-      <text x="76" y="172">
-        Dosen S1 Bisnis Digital — <tspan fill="#f8fafc" font-weight="600">Universitas Kuningan (UNIKU)</tspan>
+    <g font-family="'Ubuntu', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" fill="#d4d4d4">
+      <circle cx="62" cy="146" r="4" fill="#e95420"/>
+      <text x="76" y="152">
+        Dosen S1 Bisnis Digital — <tspan fill="#f7f7f7" font-weight="600">Universitas Kuningan (UNIKU)</tspan>
       </text>
 
-      <circle cx="62" cy="198" r="4" fill="#818cf8"/>
-      <text x="76" y="204">
-        Founder — <tspan fill="#f8fafc" font-weight="600">PT Digital Pustaka Karya Indonesia</tspan>
+      <circle cx="62" cy="178" r="4" fill="#e49ce0"/>
+      <text x="76" y="184">
+        Founder — <tspan fill="#f7f7f7" font-weight="600">PT Digital Pustaka Karya Indonesia</tspan>
+      </text>
+
+      <circle cx="62" cy="210" r="4" fill="#26a269"/>
+      <text x="76" y="216">
+        Co-Founder &amp; CTO — <tspan fill="#f7f7f7" font-weight="600">Peta Trader</tspan><tspan fill="#b0b0b0"> (peta-trader.id)</tspan>
       </text>
     </g>
 
     <!-- Bottom Highlight Tags -->
-    <g transform="translate(56, 244)" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="600">
-      <rect x="0" y="0" width="142" height="32" rx="8" fill="#1e293b" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.4"/>
-      <text x="16" y="20" fill="#7dd3fc">AI &amp; LLM / RAG</text>
+    <g transform="translate(56, 266)" font-family="'Ubuntu Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="12.5" font-weight="600" text-anchor="middle">
+      <rect x="0" y="0" width="146" height="32" rx="6" fill="#242424" stroke="#e95420" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="73" y="20.5" fill="#f7f7f7">AI &amp; LLM / RAG</text>
 
-      <rect x="156" y="0" width="234" height="32" rx="8" fill="#1e293b" fill-opacity="0.9" stroke="#818cf8" stroke-opacity="0.4"/>
-      <text x="172" y="20" fill="#c7d2fe">Data Mining &amp; Machine Learning</text>
+      <rect x="158" y="0" width="264" height="32" rx="6" fill="#242424" stroke="#77216f" stroke-opacity="0.85" stroke-width="1"/>
+      <text x="290" y="20.5" fill="#e49ce0">Data Mining &amp; Machine Learning</text>
 
-      <rect x="404" y="0" width="238" height="32" rx="8" fill="#1e293b" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.4"/>
-      <text x="420" y="20" fill="#6ee7b7">Sistem Informasi Manajemen</text>
+      <rect x="434" y="0" width="236" height="32" rx="6" fill="#242424" stroke="#3584e4" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="552" y="20.5" fill="#8ec5fc">Google Cloud &amp; Self-Hosted</text>
 
-      <rect x="656" y="0" width="208" height="32" rx="8" fill="#1e293b" fill-opacity="0.9" stroke="#fbbf24" stroke-opacity="0.4"/>
-      <text x="672" y="20" fill="#fde68a">Self-Hosted Home AI Lab</text>
+      <rect x="682" y="0" width="242" height="32" rx="6" fill="#242424" stroke="#26a269" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="803" y="20.5" fill="#78dba9">System Builder &amp; Automation</text>
     </g>
 
     <!-- Border Frame -->
-    <rect x="0.5" y="0.5" width="1199" height="319" rx="16" ry="16" fill="none" stroke="#334155" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="1199" height="339" rx="12" ry="12" fill="none" stroke="#3d3d3d" stroke-width="1"/>
   </g>
 </svg>

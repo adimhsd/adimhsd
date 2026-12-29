@@ -5,17 +5,12 @@
 
   <br />
 
-  <a href="https://adi-muhamad.my.id">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Lecturer+S1+Bisnis+Digital+%40+FEB+UNIKU;Founder+%40+PT+Digital+Pustaka+Karya+Indonesia;Lecturer+by+Day%2C+Coder+by+Night;System+Builder+%26+Automation;Building+Practical+AI%2C+RAG%2C+Data+Mining+%26+Web+Systems;A+sontoloy+human+being%2C+nothing+more+nothing+less" alt="Typing SVG" />
-  </a>
-
-  <br />
-
   <p align="center">
     <a href="https://adi-muhamad.my.id" target="_blank"><img src="https://img.shields.io/badge/Website_%26_CV-adi--muhamad.my.id-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
     <a href="https://chat.adi-muhamad.my.id" target="_blank"><img src="https://img.shields.io/badge/AI_Chatbot_(RAG)-chat.adi--muhamad.my.id-6366f1?style=for-the-badge&logo=openai&logoColor=white" alt="AI Chatbot RAG" /></a>
     <a href="https://exam.adi-muhamad.my.id" target="_blank"><img src="https://img.shields.io/badge/Exam_AI-exam.adi--muhamad.my.id-10b981?style=for-the-badge&logo=fastapi&logoColor=white" alt="Exam AI" /></a>
     <a href="https://pustakakarya-id.web.app/" target="_blank"><img src="https://img.shields.io/badge/Pustaka_Karya-PT_DPKI-f59e0b?style=for-the-badge&logo=gitbook&logoColor=white" alt="PT Digital Pustaka Karya Indonesia" /></a>
+    <a href="https://peta-trader.id/founders" target="_blank"><img src="https://img.shields.io/badge/Peta_Trader-CTO_%26_Co--Founder-e95420?style=for-the-badge&logo=tradingview&logoColor=white" alt="Peta Trader — Co-Founder & CTO" /></a>
   </p>
 
   <p align="center">
@@ -40,6 +35,7 @@ Halo! Saya **Adi Muhamad Muhsidi, S.SI., M.Kom.**, seorang akademisi dan praktis
 
 - 🎓 **Akademisi:** Dosen Program Studi **S1 Bisnis Digital**, Fakultas Ekonomi dan Bisnis (FEB), **Universitas Kuningan (UNIKU)**.
 - 🏢 **Kewirausahaan:** Pendiri & Pemilik **PT Digital Pustaka Karya Indonesia** ([pustakakarya-id.web.app](https://pustakakarya-id.web.app/)).
+- 🚀 **Co-Founder & CTO:** Co-Founder sekaligus Chief Technology Officer (CTO) di **[Peta Trader](https://peta-trader.id/founders)**.
 - 🔬 **Fokus Karya:** Mengembangkan aplikasi dan sistem berbasis **Artificial Intelligence (LLM, RAG, AI Agent)**, **Data Mining**, **Machine Learning**, dan **Web / Self-Hosted Infrastructure** yang bersifat praktis, realistis, serta berdampak langsung bagi pendidikan, kampus, dan UMKM.
 - 💬 **Moto:** *"Whatever we do, people always have something to say."*
 
@@ -122,10 +118,15 @@ Halo! Saya **Adi Muhamad Muhsidi, S.SI., M.Kom.**, seorang akademisi dan praktis
   <img src="https://img.shields.io/badge/LLM_%26_RAG-AI_Agents-6366f1?style=flat-square&logo=openai&logoColor=white" alt="LLM & RAG" />
   <img src="https://img.shields.io/badge/n8n-Workflow_Automation-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/Google_Colab-Notebooks-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab" />
+  <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI" />
+  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery" />
 </p>
 
 #### ☁️ Cloud, DevOps & Home Lab
 <p>
+  <img src="https://img.shields.io/badge/Google_Cloud_(GCP)-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud Platform (GCP)" />
+  <img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run" />
+  <img src="https://img.shields.io/badge/Compute_Engine-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Compute Engine" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Ubuntu_Server-HomeServerAdi-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu Server" />
